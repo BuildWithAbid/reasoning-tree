@@ -1,0 +1,6 @@
+# A redacted transcript is still a real session — keep it out of the repo.
+session-redacted.jsonl
+*.mp4
+
+.DS_Store
+node_modules/

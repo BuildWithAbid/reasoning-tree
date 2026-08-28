@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>reasoning tree</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg id="stage" aria-label="Animated reasoning tree of a Claude Code session"></svg>
+
+<div id="drop">
+  <p id="dropmsg">drop a session transcript</p>
+  <label for="file" id="pick">choose a .jsonl file</label>
+  <input id="file" type="file" accept=".jsonl,application/jsonl,text/plain">
+  <p id="hint">~/.claude/projects/&lt;project&gt;/&lt;session-id&gt;.jsonl</p>
+</div>
+
+<div id="controls">
+  <button id="play" type="button">play</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0" step="1" aria-label="scrub">
+  <select id="speed" aria-label="speed">
+    <option value="0.5">0.5&times;</option>
+    <option value="1" selected>1&times;</option>
+    <option value="1.5">1.5&times;</option>
+    <option value="2">2&times;</option>
+  </select>
+  <span id="meta"></span>
+</div>
+
+<script src="d3.v7.min.js"></script>
+<script src="parser.js"></script>
+<script src="render.js"></script>
+</body>
+</html>
